@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo · Dentomedical · Clínica dental en Chillán</title>
+<meta name="robots" content="noindex">
+<link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<script defer src="pagina.js"></script>
+<script defer src="reserva.js"></script>
+</head>
+<body id="inicio">
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 5 3 3 5-5"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+</svg>
+<div class="demo-notice">Sitio de demostración · Las reservas son simuladas.</div><header><div class="wrap bar">
+<a class="brand" href="#inicio"><img src="assets/logo-dentomedical.jpg" alt="DentoMedical" width="447" height="447"></a>
+<nav id="nav"><a href="#inicio">Inicio</a><a href="#especialidades">Servicios</a><a href="#clinica">La clínica</a><a href="#preguntas">Preguntas frecuentes</a></nav>
+<button class="cta" data-reservar><svg><use href="#cal"/></svg>Agendar hora</button>
+<button class="menu" aria-label="Menú" aria-controls="nav" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</div></header>
+<main>
+<section class="hero"><img src="assets/dentomedical.webp" alt="Box dental y pasillo de Dentomedical en Chillán"><div class="wrap">
+<div class="location"><svg><use href="#pin"/></svg>Av. Los Puelches 245 · Chillán</div>
+<h1>Sonríe con<br><span>DentoMedical</span></h1>
+<p>Atención dental para niños y adultos en Chillán. Desde tu primera limpieza hasta un tratamiento de ortodoncia.</p>
+<div class="actions"><button class="cta" data-reservar><svg><use href="#cal"/></svg>Agenda tu cita</button><a href="#especialidades">Ver servicios <svg><use href="#arrow"/></svg></a></div>
+</div></section>
+<section id="especialidades" class="wrap block">
+<div class="row"><h2>Nuestros servicios</h2><div class="controls"><button aria-label="Especialidad anterior"><svg><use href="#arrow"/></svg></button><button aria-label="Especialidad siguiente"><svg><use href="#arrow"/></svg></button></div></div>
+<div class="track"></div>
+</section>
+<section class="dentist wrap" aria-labelledby="dentist-name">
+  <a href="https://www.instagram.com/dentomedical24/p/C2QOscsxzTv/" target="_blank" rel="noopener noreferrer"><img src="assets/felipe-jimenez.jpg" loading="lazy" width="640" height="640" alt="Felipe Jiménez en la consulta de DentoMedical. Ver publicación en Instagram"></a>
+  <div><h2 id="dentist-name">Felipe Jiménez</h2><strong>Cirujano dentista</strong>
+  <p>¿Necesitas una tapadura, una corona o una prótesis removible? Agenda una evaluación para conversar sobre tu caso y conocer las opciones de tratamiento.</p>
+  <div class="clinic-links"><button class="cta" data-reservar="Evaluación dental">Agendar evaluación</button><a href="tel:+56999370386">+56 9 9937 0386</a></div>
+  </div>
+</section>
+
+<section id="clinica" class="wrap block split"><img loading="lazy" src="assets/dentomedical-2.webp" alt="Fachada de Dentomedical en Los Puelches 245, Chillán"><div><h2>Conoce Dentomedical</h2><p>Estamos en Avenida Los Puelches 245, Chillán. Para consultar los horarios de atención o coordinar una visita, contáctanos por teléfono o Instagram.</p><div class="clinic-links"><a href="tel:+56999370386">Llamar a la clínica <svg><use href="#arrow"/></svg></a><a class="instagram" href="https://www.instagram.com/dentomedical24/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Dentomedical, @dentomedical24 (abre en otra pestaña)"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r="1" stroke="none" fill="currentColor"/></svg>@dentomedical24</a></div></div></section>
+<div class="tint"><div class="wrap block columns">
+<section id="visita"><h2>Tu primera visita</h2><p>Conversamos sobre el motivo de tu consulta, revisamos tu salud dental y te explicamos qué alternativas tienes.</p></section>
+<section><h2>Tu presupuesto</h2><p>Antes de iniciar un tratamiento, revisamos contigo el costo de cada etapa y cuántas visitas podría requerir.</p></section>
+</div></div>
+<section id="preguntas" class="wrap block columns"><h2>Preguntas frecuentes</h2><div>
+<details><summary>¿Qué otros tratamientos ofrecen?</summary><p>También puedes consultar por endodoncias, tapaduras, coronas y prótesis removibles. Para estos tratamientos, selecciona Evaluación dental en la agenda.</p></details>
+<details><summary>¿Qué llevo a la primera consulta?</summary><p>Trae tu documento de identidad. Si tienes radiografías o informes dentales recientes, puedes traerlos también.</p></details>
+<details><summary>¿Puedo acompañar a mi hijo?</summary><p>Sí, puedes acompañarlo y conversar con el equipo de odontopediatría durante la visita.</p></details>
+<details><summary>¿Puedo pedir hora sin elegir un tratamiento?</summary><p>Sí. Selecciona Evaluación dental en la agenda para conversar sobre tus dudas antes de elegir.</p></details>
+</div></section>
+<section class="booking"><div class="wrap row"><div><h2>Elige tu próxima hora</h2><p>Chillán, Región de Ñuble · Agenda de demostración</p></div><button class="cta" data-reservar><svg><use href="#cal"/></svg>Agendar hora</button></div></section>
+</main>
+<footer class="wrap row"><a class="brand" href="#inicio"><img src="assets/logo-dentomedical.jpg" alt="DentoMedical" width="447" height="447"></a> <a class="instagram" href="https://www.instagram.com/dentomedical24/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Dentomedical, @dentomedical24 (abre en otra pestaña)"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r="1" stroke="none" fill="currentColor"/></svg>@dentomedical24</a> <a href="https://ortodonchile.com/chillan/dentomedical/">Fotos de la clínica en OrtodonChile</a> <a href="#inicio">Volver al inicio ↑</a></footer>
+<dialog id="info"><button class="close" aria-label="Cerrar">×</button><h2></h2><p></p><button class="cta" data-reservar>Agendar hora</button></dialog>
+</body></html>
